@@ -1,0 +1,41 @@
+{
+  "app": "ova-ecopulse9-iot",
+  "public": true,
+  "brand": {
+    "version": "3.8.1",
+    "manifestSha256": "ecce44d7902d35b55371445891fe47898f88baa7c54fe7b37266fc6f354a2d28"
+  },
+  "verifier": "scripts/brand-verify.mjs",
+  "files": [
+    {
+      "from": "logo/willedtech-horizontal.svg",
+      "to": "brand/willedtech-horizontal.svg",
+      "sha256": "dbb0a0f441fdf0a2a92789ea2fa77f06a2d843b3d98b6d67877f5f9df829ae83"
+    },
+    {
+      "from": "logo/willedtech-horizontal-negativo.svg",
+      "to": "brand/willedtech-horizontal-negativo.svg",
+      "sha256": "6fbbfa93cc551517b56819f7c5a81e2ec220c311bb269327d113c15e9cf6accb"
+    },
+    {
+      "from": "logo/favicon.svg",
+      "to": "brand/favicon.svg",
+      "sha256": "a9212f6a241c8fc22041ea4478b763b1936300db50437bde4fe7d5a6c54b587d"
+    },
+    {
+      "from": "tokens/willedtech.css",
+      "to": "brand/willedtech.css",
+      "sha256": "f0b8fc7f9ca7d1bb4f792d72d51615f70185fe0285bb70a65c66a8e60ac9b625"
+    },
+    {
+      "from": "tokens/willedtech-motion.css",
+      "to": "brand/willedtech-motion.css",
+      "sha256": "03d8ecd143478aaeb0dfb56e7049c5991727267ef59e6d6421222c0f6c55660a"
+    },
+    {
+      "from": "tools/brand-verify.mjs",
+      "to": "scripts/brand-verify.mjs",
+      "sha256": "08dfda00d5dc12c10893dc47a0fe89056b74fc126bdfa83d570760d1c174e1f1"
+    }
+  ]
+}
